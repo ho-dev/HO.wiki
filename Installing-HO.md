@@ -2,9 +2,8 @@
 ## JAVA 
 
 Hattrick Organizer! requires Java as runtime environment JDK >= 8.0
-
-Go to the Java-website https://www.java.com and install Java.
-Sometimes it is needed to uninstall older java versions first https://www.java.com/en/download/faq/remove_olderversions.xml.
+* Go to the Java-website https://www.java.com and install Java.
+* Sometimes it is needed to uninstall older java versions first https://www.java.com/en/download/faq/remove_olderversions.xml.
 
 
 ## Choose your Download

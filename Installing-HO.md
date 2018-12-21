@@ -54,3 +54,9 @@ Then select the folder where you want to store his hrf (another folder than that
 
 **MacOS**: not supported  (because the app is not signed)
 **Windows / Linux** you can upgrade to the next version of HO using the update function
+
+## Restoring database
+
+If any problem, make a backup from your folder db (and file user.xml if you have more than one team)
+
+In your db folder are zip files. Extract one of them into your current folder. You get a warning message if you want to overwrite existing files, confirm it with “Yes”.

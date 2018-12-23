@@ -1,6 +1,8 @@
 Welcome to the HO wiki!
 
-English / Français / other translations ? send an HT-Mail with them to [DavidatorusF [userid=9100817]](https://www.hattrick.org/goto.ashx?path=%2FClub%2FManager%2F%3FuserId%3D9100817%26browseIds%3D)
+English / Français 
+
+other translations ? send an HT-Mail with them to [DavidatorusF [userid=9100817]](https://www.hattrick.org/goto.ashx?path=%2FClub%2FManager%2F%3FuserId%3D9100817%26browseIds%3D)
 
 ***
 

@@ -1,7 +1,7 @@
 [English](#English) / [Français](#Français)
 
 ***
-# English
+### English
 **JAVA** 
 
 Hattrick Organizer! requires Java as runtime environment JDK >= 8.0
@@ -66,7 +66,7 @@ If any problem, make a backup from your folder db (and file user.xml if you have
 In your db folder are zip files. Extract one of them into your current folder. You get a warning message if you want to overwrite existing files, confirm it with “Yes”.
 
 ***
-# Français
+### Français
 
 
 ***

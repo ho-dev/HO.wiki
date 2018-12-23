@@ -23,7 +23,9 @@ Doubleclick on the Hattrick Organizer application, it will ask you if you want t
 All are not enabled by default, select and set the ones you plan to use (File → Preferences → Modules tab)
 
 automatic = activated in the tabs when HO starts!
+
 enabled = available in functions but not loaded at startup
+
 disabled = unavailable, unless you activate them ^^
 
 for "team analyzer" and "Player analysis", there are other options that can be activated

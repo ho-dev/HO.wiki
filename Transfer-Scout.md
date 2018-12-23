@@ -14,21 +14,22 @@ Go to the page of a player over 17 years in hattrick, and use the button copy fr
 
 This also works with the Youth Academy provided they have the required age to enter in senior
 
-They are for you to paste this information (CTRL+V) into “Paste Playerdata” and click on the appropiate button “Apply”
-
-NB : The language in HO and in hattrick must be the same for use this module
+They are for you to paste this information (CTRL+V) into “Paste Playerdata” and click on the appropriate button “Apply”
 
 **The buttons:**
 
-**Add** : Add to list simulated player
+* **Add** : Add to list simulated player
 
-**Replace list item** : Select a player from the list, change the features and update it
+* **Replace list item** : Select a player from the list, change the features and update it
 
-**Remove list item** : Delete the selected player list
+* **Remove list item** : Delete the selected player list
 
-**Remove all player** : Resetting the player list
+* **Remove all player** : Resetting the player list
 
-**Mini-Scout** : Reduced mode of this module
+* **Mini-Scout** : Reduced mode of this module
 
-**Add player** : Add your selected player to your squad to see its contribution to your team; When you will restart HO!, the player will no longer be present but you can add it again through this module.
+* **Add player** : Add your selected player to your squad to see its contribution to your team; When you will restart HO!, the player will no longer be present but you can add it again through this module.
 
+NB : The language in HO and in hattrick must be the same for use this module
+
+***

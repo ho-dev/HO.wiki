@@ -1,4 +1,4 @@
-Welcome to the HO wiki!
+### Welcome to the HO wiki!
 
 [English](#English) / [Français](#Français) 
 

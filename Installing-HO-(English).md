@@ -44,7 +44,7 @@ Enter your login details as requested, Hattrick will give you a code Copy the co
 Little trick: select the code then CTRL + C to copy it and CTRL + V to paste it
 
 **How add an other team**
-File → Database → Database/User administration: Press 'Add', enter your username, 'Save' then restart HO
+File → Database → Database/User administration: Press 'Add', enter your teamname, 'Save' then restart HO
 
 ## HRFs files
 

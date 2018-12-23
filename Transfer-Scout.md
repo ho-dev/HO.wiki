@@ -1,7 +1,7 @@
 [English](#English) / [Français](#Français)
 
 ***
-# English
+### English
 **Transfer Scout**
 
 In the tab “Squad”, you can simulate a player by “Skilltester”.
@@ -40,7 +40,7 @@ They are for you to paste this information (CTRL+V) into “Paste Playerdata” 
 NB : The language in HO and in hattrick must be the same for use this module
 
 ***
-# Français
+### Français
 **Recrutement**
 
 Dans l'onglet “Effectifs”, vous pouvez simuler un joueur via “Tester les caractéristiques”.

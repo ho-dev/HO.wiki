@@ -1,3 +1,5 @@
+**Transfer Scout**
+
 In the tab “Squad”, you can simulate a player by “Skilltester”.
 In this module, you can save your simulation player for later use.
 
@@ -5,16 +7,16 @@ There's two way
 
 1.  "Use classic pages" is checked under legacy settings in your "Site Preferences" on Hattrick.
 
-Go to the page of a player over 17 years in hattrick, and copy the entire page: CTRL+A (to select the whole page) and then CTRL+C (to copy it to the clipboard )
+Go to the page of a player over 17 years in hattrick, and copy the entire page: CTRL+A (to select the whole page) and then CTRL+C (to copy it to the clipboard).
 
 2. you use new style and "Enable copy to clipboard" is checked under "Appearance" in "Site Preferences" on Hattrick.
 
-Go to the page of a player over 17 years in hattrick, and use the button copy from Hattrick "C" top right of the page
+Go to the page of a player over 17 years in hattrick, and use the button copy from Hattrick "C" top right of the page.
 
 
-This also works with the Youth Academy provided they have the required age to enter in senior
+This also works with the Youth Academy provided they have the required age to enter in senior.
 
-They are for you to paste this information (CTRL+V) into “Paste Playerdata” and click on the appropriate button “Apply”
+They are for you to paste this information (CTRL+V) into “Paste Playerdata” and click on the appropriate button “Apply”.
 
 **The buttons:**
 
@@ -33,3 +35,34 @@ They are for you to paste this information (CTRL+V) into “Paste Playerdata” 
 NB : The language in HO and in hattrick must be the same for use this module
 
 ***
+**Recrutement**
+
+Dans l'onglet “Effectifs”, vous pouvez simuler un joueur via “Tester les caractéristiques”.
+Dans ce module, vous pourrez sauvegarder votre simulation de joueur en vue d'une utilisation ultérieure.
+Recrutement
+
+Il y a deux méthodes:
+
+1.  "Utiliser les pages classiques" est coché sous "Paramètres d'origine" dans vos "Préférences du site" sur Hattrick.
+
+Rendez vous sur la page d'un joueur de plus de 17 ans sur Hattrick, et copier la page entière: CTRL+A (pour sélectionner toute la page) puis CTRL+C (pour la copier dans le presse-papier).
+
+2. Vous utilisez le nouveau style et "Permettre la copie dans le presse-papiers" est coché sous "Apparence" dans vos "Préférences du site" sur Hattrick.
+
+Rendez vous sur la page d'un joueur de plus de 17 ans sur Hattrick, et utilisez le bouton copier de Hattrick "C" en haut à droite de la page.
+
+
+Cela fonctionne aussi avec les joueurs de l'Académie Des Jeunes pourvu qu'ils aient l'âge requis pour entrer chez les seniors.
+
+Ils ne vous restent plus qu'à coller ces informations (CTRL+V) dans “Coller les données du joueur” et cliquer sur le bouton “Appliquer” approprié.
+
+**les boutons**:
+
+* **Ajouter** : Ajoutez le joueur simulé à la liste
+* **Ajuster joueur liste** : Sélectionnez un joueur de la liste, modifiez ces caractéristiques et mettez le à jour
+* **Retirer joueur liste** : Supprimez le joueur sélectionné de la liste
+* **Retirer tous les joueurs** : Remise à zéro de la liste des joueurs
+* Calculette du recruteur : Mode réduit de ce module
+* **Ajouter joueur effectif** : Ajoutez le joueur sélectionné à votre effectif afin de voir sa contribution au sein de votre équipe; Au redémarrage de HO!, le joueur n'y sera plus présent mais vous aurez toujours moyen de l'y remettre si besoin.
+
+PS: La langue doit être la même sur HO! et sur hattrick

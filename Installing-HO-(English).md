@@ -45,6 +45,9 @@ Enter your login details as requested, Hattrick will give you a code Copy the co
 
 Little trick: select the code then CTRL + C to copy it and CTRL + V to paste it
 
+**How add an other team**
+File → Database → Database/User administration: Press 'Add', enter your username, 'Save' then restart HO
+
 ## HRFs files
 
 Storage of your hrf: it is not mandatory but if you decide to store them, please make sure to select a folder in which you have writing rights.

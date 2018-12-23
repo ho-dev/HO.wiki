@@ -1,5 +1,7 @@
 Welcome to the HO wiki!
 
+English / Français / need more translations ? send an HT-Mail to [DavidatorusF [userid=9100817]](https://www.hattrick.org/goto.ashx?path=%2FClub%2FManager%2F%3FuserId%3D9100817%26browseIds%3D)
+
 ***
 
 HO 1435, reviewed and recoded in depth, will not update the previous versions, but will be able to take back your old data.

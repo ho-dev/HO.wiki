@@ -1,0 +1,20 @@
+In the tab “Squad”, you can simulate a player by “Skilltester”.
+In this module, you can save your simulation player for later use.
+
+To do this, go to the page of a player over 17 years in hattrick, and copy the entire page: CTRL+A (to select the whole page) and then CTRL+C (to copy it to the clipboard )
+
+This also works with the Youth Academy provided they have the required age to enter in senior
+
+They are for you to paste this information (CTRL+V) into “Paste Playerdata” and click “Apply”
+
+NB : The language in HO and in hattrick must be the same for use this module
+
+The buttons:
+
+    Add : Add to list simulated player
+    Replace list item : Select a player from the list, change the features and update it
+    Remove list item : Delete the selected player list
+    Remove all player : Resetting the player list
+    Mini-Scout : Reduced mode of this module
+    Add player : Add your selected player to your squad to see its contribution to your team; When you will restart HO!, the player will no longer be present but you can add it again through this module.
+

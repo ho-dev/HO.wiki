@@ -12,7 +12,7 @@ Go to the page of a player over 17 years in hattrick, and copy the entire page: 
 2. you use new style and "Enable copy to clipboard" is checked under "Appearance" in "Site Preferences" on Hattrick.
 
 Go to the page of a player over 17 years in hattrick, and use the button copy from Hattrick "C" top right of the page.
-
+![Hattrick Copy Button](https://snag.gy/p1Jbn5.jpg)
 
 This also works with the Youth Academy provided they have the required age to enter in senior.
 
@@ -50,7 +50,7 @@ Rendez vous sur la page d'un joueur de plus de 17 ans sur Hattrick, et copier la
 2. Vous utilisez le nouveau style et "Permettre la copie dans le presse-papiers" est coché sous "Apparence" dans vos "Préférences du site" sur Hattrick.
 
 Rendez vous sur la page d'un joueur de plus de 17 ans sur Hattrick, et utilisez le bouton copier de Hattrick "C" en haut à droite de la page.
-
+![Hattrick Copy Button](https://snag.gy/p1Jbn5.jpg)
 
 Cela fonctionne aussi avec les joueurs de l'Académie Des Jeunes pourvu qu'ils aient l'âge requis pour entrer chez les seniors.
 

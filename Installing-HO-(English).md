@@ -43,7 +43,8 @@ Enter your login details as requested, Hattrick will give you a code Copy the co
 
 Little trick: select the code then CTRL + C to copy it and CTRL + V to paste it
 
-**How add an other team**
+**Add an other team in HO**
+
 File → Database → Database/User administration: Press 'Add', enter your teamname, 'Save' then restart HO
 
 ## HRFs files
@@ -63,3 +64,5 @@ Then select the folder where you want to store his hrf (another folder than that
 If any problem, make a backup from your folder db (and file user.xml if you have more than one team)
 
 In your db folder are zip files. Extract one of them into your current folder. You get a warning message if you want to overwrite existing files, confirm it with “Yes”.
+
+***

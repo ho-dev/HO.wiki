@@ -1,24 +1,34 @@
 In the tab “Squad”, you can simulate a player by “Skilltester”.
 In this module, you can save your simulation player for later use.
 
-To do this, go to the page of a player over 17 years in hattrick, and copy the entire page: CTRL+A (to select the whole page) and then CTRL+C (to copy it to the clipboard )
+There's two way
+
+1.  "Use classic pages" is checked under legacy settings in your "Site Preferences" on Hattrick.
+
+Go to the page of a player over 17 years in hattrick, and copy the entire page: CTRL+A (to select the whole page) and then CTRL+C (to copy it to the clipboard )
+
+2. you use new style and "Enable copy to clipboard" is checked under "Appearance" in "Site Preferences" on Hattrick.
+
+Go to the page of a player over 17 years in hattrick, and use the button copy from Hattrick "C" top right of the page
+
 
 This also works with the Youth Academy provided they have the required age to enter in senior
 
-They are for you to paste this information (CTRL+V) into “Paste Playerdata” and click “Apply”
+They are for you to paste this information (CTRL+V) into “Paste Playerdata” and click on the appropiate button “Apply”
 
 NB : The language in HO and in hattrick must be the same for use this module
 
-The buttons:
-Add : Add to list simulated player
+**The buttons:**
 
-Replace list item : Select a player from the list, change the features and update it
+**Add** : Add to list simulated player
 
-Remove list item : Delete the selected player list
+**Replace list item** : Select a player from the list, change the features and update it
 
-Remove all player : Resetting the player list
+**Remove list item** : Delete the selected player list
 
-Mini-Scout : Reduced mode of this module
+**Remove all player** : Resetting the player list
 
-Add player : Add your selected player to your squad to see its contribution to your team; When you will restart HO!, the player will no longer be present but you can add it again through this module.
+**Mini-Scout** : Reduced mode of this module
+
+**Add player** : Add your selected player to your squad to see its contribution to your team; When you will restart HO!, the player will no longer be present but you can add it again through this module.
 

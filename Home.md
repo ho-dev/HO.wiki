@@ -1,18 +1,18 @@
 Welcome to the HO wiki!
 
-English / Français 
+[English](#English) / [Français](#Français) 
 
 other translations ? send an HT-Mail with them to [DavidatorusF [userid=9100817]](https://www.hattrick.org/goto.ashx?path=%2FClub%2FManager%2F%3FuserId%3D9100817%26browseIds%3D)
 
 ***
-English
+# English
 
 HO 1435, reviewed and recoded in depth, will not update the previous versions, but will be able to take back your old data.
 
 You will need to make a fresh installation  (mean in an other repertory than your previous HO), then just have to paste your db or yours db and user.xml in the installation folder of HO to retrieve your history.
 
 ***
-Français
+# Français
 
 HO 1435, revu et recodé en profondeur, ne mettra pas à jour les précédentes versions, mais pourra reprendre vos anciennes données.
 

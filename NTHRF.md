@@ -2,6 +2,44 @@
 
 ***
 ### English
+If you're the national team coach, you can use Nthrf to get current players and their skills in HO! in just a few clicks. This module creates a hrf file with the data of the national team.
+
+This module can only be used by national team coach in place of NT / U20!
+
+**Start**
+
+1. Rename the link for your HO! in myHO.
+
+2. Install a 2nd HO in another directory, ie if your hattrickorganizer folder is in C:/ho, you can make another one in C:/NT/ho (it's an example, NT being for National Team) for your national team.
+
+3. Once done, you will have a second link for HO! on your desktop, rename it as NTHO so you do not go wrong when you use your shortcuts.
+
+4. Activate the Nthrf module (file → preferences → modules) and restart NTHO.
+
+5. Select from the menu: Modules → Nthrf → download xml. A small dialog box will appear.
+
+6. Click on "Download" and HO! will bring you to hattrick's authorization.
+
+** Download **
+
+7. You just have to go through your NTHO and Nthrf → download xml (no way to do F11 or download it, we agree).
+
+The module will download all the necessary data. If everything went well, you will see the "Download Nthrf file ..." dialog where you can choose the location and the name of the new hrf file:
+
+8. After saving the file, click "OK" to close the module dialog box.
+
+**Import**
+
+9. In the menu: file → "import hrf from hard drive" and select the Nthrf file you just saved to have the data of your selection.
+
+10. You will see the internationals immediately in the list of players.
+
+**To know**
+
+** Never import data from Nthrf into your own HO! Use only a second installation! **
+
+* Injuries, cards and goals will be missing if the player has a match at the time of the Nthrf download.
+* You can only download the Nthrf file once per HO session! - the download button remains disabled after the first activation.
 
 ***
 ### Français
@@ -27,7 +65,7 @@ Ce module ne peut être utilisé uniquement que par le sélectionneur en place d
 
 7. Tu n'as plus qu'à passer par ton NTHO et Nthrf → télécharger xml (pas question de faire F11 ou télécharger màj, on est bien d'accord).
 
-Le module va télécharger toutes les données nécessaires, en fonction de la connexion Internet et de la vitesse du serveur HT, cela peut prendre un certain temps (quelques minutes). Si tout s'est bien passé, vous verrez la boite de dialogue “Télécharger le fichier Nthrf…” où tu peux choisir l'emplacement et le nom du nouveau fichier hrf:
+Le module va télécharger toutes les données nécessaires. Si tout s'est bien passé, vous verrez la boite de dialogue “Télécharger le fichier Nthrf…” où tu peux choisir l'emplacement et le nom du nouveau fichier hrf:
 
 8. Après avoir enregistré le fichier, clique sur “OK” pour fermer la boîte de dialogue du module.
 
@@ -43,5 +81,7 @@ Le module va télécharger toutes les données nécessaires, en fonction de la c
 
 * Les blessures, cartons et buts seront manquants, si le joueur a un match au moment du téléchargement Nthrf.
 * Vous ne pouvez télécharger le fichier Nthrf qu'une seule fois par session de HO! - le bouton de téléchargement reste désactivé après la première activation.
+
+***
 
 

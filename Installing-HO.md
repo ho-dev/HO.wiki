@@ -51,13 +51,13 @@ File → Database → Database/User administration: Press 'Add', enter your team
 
 Storage of your hrf: it is not mandatory but if you decide to store them, please make sure to select a folder in which you have writing rights.
 
-For the 2nd platinum team: In the "Team Selection" window, select your 2nd team
+For an other team: In the "Team Selection" window, select your other team
 Then select the folder where you want to store his hrf (another folder than that of your first team)
 
 **Update**
 
-**MacOS**: not supported  (because the app is not signed)
-**Windows / Linux** you can upgrade to the next version of HO using the update function
+* **MacOS**: not supported  (because the app is not signed)
+* **Windows / Linux** you can upgrade to the next version of HO using the update function
 
 **Restoring database**
 

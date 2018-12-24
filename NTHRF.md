@@ -20,7 +20,7 @@ This module can only be used by national team coach in place of NT / U20!
 
 6. Click on "Download" and HO! will bring you to hattrick's authorization.
 
-** Download **
+**Download**
 
 7. You just have to go through your NTHO and Nthrf → download xml (no way to do F11 or download it, we agree).
 
@@ -36,7 +36,7 @@ The module will download all the necessary data. If everything went well, you wi
 
 **To know**
 
-** Never import data from Nthrf into your own HO! Use only a second installation! **
+**Never import data from Nthrf into your own HO! Use only a second installation!**
 
 * Injuries, cards and goals will be missing if the player has a match at the time of the Nthrf download.
 * You can only download the Nthrf file once per HO session! - the download button remains disabled after the first activation.

@@ -9,19 +9,19 @@ In this module, you can save your simulation player for later use.
 
 There's two way
 
-1.  "Use classic pages" is checked under legacy settings in your "Site Preferences" on Hattrick.
-
-Go to the page of a player over 17 years in hattrick, and copy the entire page: CTRL+A (to select the whole page) and then CTRL+C (to copy it to the clipboard).
-
-2. you use new style and "Enable copy to clipboard" is checked under "Appearance" in "Site Preferences" on Hattrick.
+**1**.  you use new style and "Enable copy to clipboard" is checked under "Appearance" in "Site Preferences" on Hattrick.
 
 Go to the page of a player over 17 years in hattrick, and use the button copy from Hattrick "C" top right of the page.
 
 ![Hattrick Copy Button](https://snag.gy/p1Jbn5.jpg)
 
+**2**. "Use classic pages" is checked under legacy settings in your "Site Preferences" on Hattrick.
+
+Go to the page of a player over 17 years in hattrick, and copy the entire page: CTRL+A (to select the whole page) then CTRL+C (to copy it to the clipboard).
+
 This also works with the Youth Academy provided they have the required age to enter in senior.
 
-They are for you to paste this information (CTRL+V) into “Paste Playerdata” and click on the appropriate button “Apply”.
+**Then**.They are for you to paste this information (CTRL+V) into “Paste Playerdata” and click on the appropriate button “Apply”.
 
 **The buttons:**
 
@@ -49,15 +49,15 @@ Recrutement
 
 Il y a deux méthodes:
 
-1.  "Utiliser les pages classiques" est coché sous "Paramètres d'origine" dans vos "Préférences du site" sur Hattrick.
-
-Rendez vous sur la page d'un joueur de plus de 17 ans sur Hattrick, et copier la page entière: CTRL+A (pour sélectionner toute la page) puis CTRL+C (pour la copier dans le presse-papier).
-
-2. Vous utilisez le nouveau style et "Permettre la copie dans le presse-papiers" est coché sous "Apparence" dans vos "Préférences du site" sur Hattrick.
+1.  Vous utilisez le nouveau style et "Permettre la copie dans le presse-papiers" est coché sous "Apparence" dans vos "Préférences du site" sur Hattrick.
 
 Rendez vous sur la page d'un joueur de plus de 17 ans sur Hattrick, et utilisez le bouton copier de Hattrick "C" en haut à droite de la page.
 
 ![Hattrick Copy Button](https://snag.gy/p1Jbn5.jpg)
+
+2. "Utiliser les pages classiques" est coché sous "Paramètres d'origine" dans vos "Préférences du site" sur Hattrick.
+
+Rendez vous sur la page d'un joueur de plus de 17 ans sur Hattrick, et copier la page entière: CTRL+A (pour sélectionner toute la page) puis CTRL+C (pour la copier dans le presse-papier).
 
 Cela fonctionne aussi avec les joueurs de l'Académie Des Jeunes pourvu qu'ils aient l'âge requis pour entrer chez les seniors.
 

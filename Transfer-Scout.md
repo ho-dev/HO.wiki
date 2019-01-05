@@ -49,13 +49,13 @@ Recrutement
 
 Il y a deux méthodes:
 
-1.  Vous utilisez le nouveau style et "Permettre la copie dans le presse-papiers" est coché sous "Apparence" dans vos "Préférences du site" sur Hattrick.
+**1**.  Vous utilisez le nouveau style et "Permettre la copie dans le presse-papiers" est coché sous "Apparence" dans vos "Préférences du site" sur Hattrick.
 
 Rendez vous sur la page d'un joueur de plus de 17 ans sur Hattrick, et utilisez le bouton copier de Hattrick "C" en haut à droite de la page.
 
 ![Hattrick Copy Button](https://snag.gy/p1Jbn5.jpg)
 
-2. "Utiliser les pages classiques" est coché sous "Paramètres d'origine" dans vos "Préférences du site" sur Hattrick.
+**2**. "Utiliser les pages classiques" est coché sous "Paramètres d'origine" dans vos "Préférences du site" sur Hattrick.
 
 Rendez vous sur la page d'un joueur de plus de 17 ans sur Hattrick, et copier la page entière: CTRL+A (pour sélectionner toute la page) puis CTRL+C (pour la copier dans le presse-papier).
 

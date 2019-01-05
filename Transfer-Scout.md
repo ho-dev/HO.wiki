@@ -69,7 +69,7 @@ Cela fonctionne aussi avec les joueurs de l'Académie Des Jeunes pourvu qu'ils a
 * **Ajuster joueur liste** : Sélectionnez un joueur de la liste, modifiez ces caractéristiques et mettez le à jour
 * **Retirer joueur liste** : Supprimez le joueur sélectionné de la liste
 * **Retirer tous les joueurs** : Remise à zéro de la liste des joueurs
-* Calculette du recruteur : Mode réduit de ce module
+* **Calculette du recruteur** : Mode réduit de ce module
 * **Ajouter joueur effectif** : Ajoutez le joueur sélectionné à votre effectif afin de voir sa contribution au sein de votre équipe; Au redémarrage de HO!, le joueur n'y sera plus présent mais vous aurez toujours moyen de l'y remettre si besoin.
 
 PS: La langue doit être la même sur HO! et sur hattrick

@@ -21,7 +21,7 @@ Go to the page of a player over 17 years in hattrick, and copy the entire page: 
 
 This also works with the Youth Academy provided they have the required age to enter in senior.
 
-**Then**.They are for you to paste this information (CTRL+V) into “Paste Playerdata” and click on the appropriate button “Apply”.
+**Then**.they are for you to paste this information (CTRL+V) into “Paste Playerdata” and click on the appropriate button “Apply”.
 
 **The buttons:**
 
@@ -61,7 +61,7 @@ Rendez vous sur la page d'un joueur de plus de 17 ans sur Hattrick, et copier la
 
 Cela fonctionne aussi avec les joueurs de l'Académie Des Jeunes pourvu qu'ils aient l'âge requis pour entrer chez les seniors.
 
-Ils ne vous restent plus qu'à coller ces informations (CTRL+V) dans “Coller les données du joueur” et cliquer sur le bouton “Appliquer” approprié.
+**Puis**.ils ne vous restent plus qu'à coller ces informations (CTRL+V) dans “Coller les données du joueur” et cliquer sur le bouton “Appliquer” approprié.
 
 **les boutons**:
 

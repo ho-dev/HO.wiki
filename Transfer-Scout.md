@@ -38,6 +38,7 @@ This also works with the Youth Academy provided they have the required age to en
 * **Add player** : Add your selected player to your squad to see its contribution to your team; When you will restart HO!, the player will no longer be present but you can add it again through this module.
 
 **NB : The language in HO and in hattrick must be the same for use this module**
+
 **NB2** : Don't forget that loyalty and mother club bonus will be reset if you buy such a player.
 
 ***
@@ -74,4 +75,5 @@ Cela fonctionne aussi avec les joueurs de l'Académie Des Jeunes pourvu qu'ils a
 * **Ajouter joueur effectif** : Ajoutez le joueur sélectionné à votre effectif afin de voir sa contribution au sein de votre équipe; Au redémarrage de HO!, le joueur n'y sera plus présent mais vous aurez toujours moyen de l'y remettre si besoin.
 
 **PS: La langue doit être la même sur HO! et sur hattrick**
-**PS2: N'oubliez pas que le bonus de fidélité et de club mère sera réinitialisé si vous achetez un tel joueur
+
+**PS2**: N'oubliez pas que le bonus de fidélité et de club mère sera réinitialisé si vous achetez un tel joueur

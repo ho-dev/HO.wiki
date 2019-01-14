@@ -76,4 +76,4 @@ Cela fonctionne aussi avec les joueurs de l'Académie Des Jeunes pourvu qu'ils a
 
 **PS: La langue doit être la même sur HO! et sur hattrick**
 
-**PS2**: N'oubliez pas que le bonus de fidélité et de club mère sera réinitialisé si vous achetez un tel joueur
+**PS2**: N'oubliez pas que la fidélité et le binus du club formateur sera réinitialisé si vous achetez un tel joueur.

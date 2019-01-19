@@ -19,3 +19,9 @@ Before submitting your changes for review, make sure to pull latest vesrion of m
 Once your changes are ready to be submitted, make sure to push your changes to GitHub before creating a pull request. 
 You will most likely be asked to make additional changes before it is finally ready to merge. 
 However, once it's ready, we will merge it, and you will have successfully contributed to the codebase!
+
+## Translations
+You can simply do so via [PoEditor](https://poeditor.com/join/project/jCaWGL1JCl)
+
+You need to fix both 'Fuzzy translation' (priority) and remaining untranslated terms.
+In case the language in which you would like to contribute is not listed in the project page please contact [capitaineFro](https://www.hattrick.org/goto.ashx?path=%2FClub%2FManager%2F%3FuserId%3D13441219%26browseIds%3D)

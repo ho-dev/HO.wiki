@@ -186,3 +186,7 @@ Para otro equipo: en la ventana de selección de equipo, seleccionar tu otro equ
 Si hay algún problema, haz una copia de seguridad de tu carpeta db (y el archivo user.xml si tienes más de un equipo).
 
 En tus carpetas db hay archivos zip. Extrae uno de ellos hacia tu carpeta actual. Recibirás un mensaje de alerta acerca de si quieres sobreescribir los datos existentes, confirmalo con Si.
+
+Thanks adridewitt
+
+***

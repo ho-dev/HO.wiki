@@ -164,7 +164,7 @@ Verás en el centro del software un botón con: Abrir URL escrito.
 
 Haz click y aparecerá un link debajo del botón abriendo una página de hattrick en tu navegador (si no se abre, copia y pega el link en el buscador). El link es del estilo: https://chpp.hattrick.org/oauth/authorize.aspx.…
 
-Entra tus datos de usuario y hattrick te dará un código. Cópialo y pégalo en HO ( Ctrl + C en HT// Ctrl +P en HO)
+Entra tus datos de usuario y hattrick te dará un código. Cópialo y pégalo en HO ( Ctrl+C en HT// Ctrl+V en HO)
 
 **Añadir otro equipo**
 

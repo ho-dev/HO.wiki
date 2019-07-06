@@ -23,7 +23,7 @@ Il vous faudra faire une nouvelle installation, il vous suffira de coller votre 
 La mise à jour des versions ultérieures se fera comme avant.
 
 ***
-### Spanish (Thanks adridewitt)
+### Spanish 
 
 HO 1435, revisado y recodificado en profundidad, no actualizará las versiones previas, pero le será permitido tomar tus viejos datos.
 

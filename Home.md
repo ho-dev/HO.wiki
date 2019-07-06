@@ -1,6 +1,6 @@
 ### Welcome to the HO wiki!
 
-[English](#English) / [Français](#Français) 
+[English](#English) / [Français](#Français) / [Spanish](#Spanish)
 
 other translations ? send an HT-Mail with them to [DavidatorusF [userid=9100817]](https://www.hattrick.org/goto.ashx?path=%2FClub%2FManager%2F%3FuserId%3D9100817%26browseIds%3D)
 
@@ -23,4 +23,12 @@ Il vous faudra faire une nouvelle installation, il vous suffira de coller votre 
 La mise à jour des versions ultérieures se fera comme avant.
 
 ***
+### Spanish (Thanks adridewitt)
 
+HO 1435, revisado y recodificado en profundidad, no actualizará las versiones previas, pero le será permitido tomar tus viejos datos.
+
+Necesitarás hacer una instalación nueva, luego has de pegar tus db o tus db y user.xml en la carpeta de instalación de HO para recuperar tu historial.
+
+La actualización de nuevas actualizaciones se llevarán a cabo como se ha explicado.
+
+***

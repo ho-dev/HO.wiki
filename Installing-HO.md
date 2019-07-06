@@ -135,9 +135,9 @@ Dans votre dossier db il y a des fichiers zip. Extrayez l'un d'eux dans votre do
 **JAVA**
 
 Hattrick Organizer! requiere Java como entorno de desarrollo JDK >= 8.0
-*Acude a la web de Java https://www.java.com e instálalo. A veces es necesario desinstalar antes las viejas versiones.
+* Acude a la web de Java https://www.java.com e instálalo. A veces es necesario desinstalar antes las viejas versiones.
 https://www.java.com/en/download/faq/remove_olderversions.xml.
-*Escoge tu tipo de descarga: hay instaladores para Windows, Linux y MacOS, pero también puedes decidir instalarlo desde una aplicación de Java
+* Escoge tu tipo de descarga: hay instaladores para Windows, Linux y MacOS, pero también puedes decidir instalarlo desde una aplicación de Java
 
 **Nota adicional para MacOS:**
 
@@ -178,8 +178,8 @@ Para otro equipo: en la ventana de selección de equipo, seleccionar tu otro equ
 
 **Actualización**
 
-MacOS: no disponible (la app no está firmada)
-Windows / Linux puedes actualizar a la siguiente versión de HO usando la función de actualizar.
+* **MacOS**: no disponible (la app no está firmada)
+* **Windows / Linux** puedes actualizar a la siguiente versión de HO usando la función de actualizar.
 
 **Realmacenar base de datos**
 

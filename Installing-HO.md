@@ -1,4 +1,4 @@
-[English](#English) / [Français](#Français)
+[English](#English) / [Français](#Français) / [Spanish](#Spanish)
 
 ***
 ### English
@@ -130,5 +130,59 @@ En cas de problème, effectuez une sauvegarde de votre dossier db (et du fichier
 
 Dans votre dossier db il y a des fichiers zip. Extrayez l'un d'eux dans votre dossier actuel. Vous recevez un message d'avertissement si vous souhaitez écraser des fichiers existants, confirmez-le avec “Oui”.
 
-
 ***
+### Spanish
+**JAVA**
+
+Hattrick Organizer! requiere Java como entorno de desarrollo JDK >= 8.0
+*Acude a la web de Java https://www.java.com e instálalo. A veces es necesario desinstalar antes las viejas versiones.
+https://www.java.com/en/download/faq/remove_olderversions.xml.
+*Escoge tu tipo de descarga: hay instaladores para Windows, Linux y MacOS, pero también puedes decidir instalarlo desde una aplicación de Java
+
+**Nota adicional para MacOS:**
+
+La carpeta db será creada en la raíz del directorio del usuario. Es molesto, pero hasta ahora no hay arreglo para ello (cuidado con las copias de seguridad de tus dados existentes)
+
+Haz click 2 veces en la aplicación Hattrick Organizer. Se te preguntará si quieres arrancar la aplicación descargada desde internet (clickar en open).
+
+Como la aplicación no está firmada por Mac Developer key, necesitar confirmar la ejecución al comenzar (ajustes de seguridad).
+
+**Módulos**
+
+No todos están permitidos por defecto. Selecciona y configura los que vas a utilizar (Archivo/File->Preferencias->Módulos):
+
+* Automático (activado al iniciarse HO)
+* Permitido (disponible en funciones pero no cargado al arrancar)
+* No permitido (no disponible, a menos que las actives)
+
+Para analizar equipo y análisis de jugador, hay otras opciones que pueden ser activadas.
+
+**Primera conexión**
+
+Pulsa F11 o ,en la barra de menú haz click a Archivo -> Descargar
+Verás en el centro del software un botón con: Abrir URL escrito.
+
+Haz click y aparecerá un link debajo del botón abriendo una página de hattrick en tu navegador (si no se abre, copia y pega el link en el buscador). El link es del estilo: https://chpp.hattrick.org/oauth/authorize.aspx.…
+
+Entra tus datos de usuario y hattrick te dará un código. Cópialo y pégalo en HO ( Ctrl + C en HT// Ctrl +P en HO)
+
+**Añadir otro equipo**
+
+Archivo -> Base de datos -> Administraciób del usuario. Click en añadir, entrar el nombre de tu equipo, guardar y reiniciar HO.
+
+**Documentos HRF**
+
+Almacenar en tu HRF: no es obligatorio pero si lo haces, asegúrate de seleccionar una carpeta donde tengas derechos de escritura
+
+Para otro equipo: en la ventana de selección de equipo, seleccionar tu otro equipo. Entonces selecciona la carpeta donde quieres guardar su HRF (otra diferente a la d e tu primer equipo).
+
+**Actualización**
+
+MacOS: no disponible (la app no está firmada)
+Windows / Linux puedes actualizar a la siguiente versión de HO usando la función de actualizar.
+
+**Realmacenar base de datos**
+
+Si hay algún problema, haz una copia de seguridad de tu carpeta db (y el archivo user.xml si tienes más de un equipo).
+
+En tus carpetas db hay archivos zip. Extrae uno de ellos hacia tu carpeta actual. Recibirás un mensaje de alerta acerca de si quieres sobreescribir los datos existentes, confirmalo con Si.

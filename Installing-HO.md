@@ -168,7 +168,7 @@ Entra tus datos de usuario y hattrick te dará un código. Cópialo y pégalo en
 
 **Añadir otro equipo**
 
-Archivo -> Base de datos -> Administraciób del usuario. Click en añadir, entrar el nombre de tu equipo, guardar y reiniciar HO.
+Archivo -> Base de datos -> Administración de BD. Click en añadir, entrar el nombre de tu equipo, guardar y reiniciar HO.
 
 **Documentos HRF**
 

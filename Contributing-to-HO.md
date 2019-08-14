@@ -11,6 +11,8 @@ If you notice a bug in the code or in docs or have suggestions for how we can im
 The code is hosted on GitHub, so you will need to use Git to clone the project and make changes to the codebase. 
 It is also suggested to use IntelliJ IDEA as the main IDE. In case you decide to use Eclipse make sure to add all the relevant filters in the .ignore accordingly.
 
+In case of problems to set the development environment up, please consult our [FAQ](FAQ) page to see the list of the most common issues.
+
 ## Contributing to the Codebase
 
 In case you are not familiar with project contribution on GitHub, we suggest you read first some [appropriate documentation](https://guides.github.com/activities/forking/)

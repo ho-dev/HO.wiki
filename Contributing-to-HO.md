@@ -26,25 +26,3 @@ You can simply do so via [PoEditor](https://poeditor.com/join/project/jCaWGL1JCl
 
 You need to fix both 'Fuzzy translation' (priority) and remaining untranslated terms.
 In case the language in which you would like to contribute is not listed in the project page please contact [capitaineFro](https://www.hattrick.org/goto.ashx?path=%2FClub%2FManager%2F%3FuserId%3D13441219%26browseIds%3D)
-
-
-## FAQ
-
-### General
-
-* I cannot perform any Gradle task. Error message is ´Could not get unknown property 'POEDITOR_APIKEY' for object of type de.jansauer.poeditor.POEditorExtension´
-
-In case you don't have a POEditor key, you simply need to remove the related reference. In ´build.gradle´ comment the line refering to ´POEDITOR_APIKEY´, e.g. ´// apiKey = POEDITOR_APIKEY´
-
-
-***
-
-
-### Mac OS X
-
-* I can compile HO, but when I try to run it a series of runtime exceptions are thrown, and the UI doesn't work as expected. Exceptions relate to ´Aqua´.
-
-Make sure that the following VM Arguments are set: `-Dapple.laf.useScreenMenuBar=true -Dapple.awt.showGroupBox=true`
-
-
-***

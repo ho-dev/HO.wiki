@@ -2,7 +2,7 @@
 
 ***
 ### English
-**Transfer Scout**
+**Transfers -> Transfer Scout**
 
 In the tab “Squad”, you can simulate a player by “Skilltester”.
 In this module, you can save your simulation player for later use.
@@ -43,7 +43,7 @@ This also works with the Youth Academy provided they have the required age to en
 
 ***
 ### Français
-**Recrutement**
+**Transferts -> Recrutement**
 
 Dans l'onglet “Effectifs”, vous pouvez simuler un joueur via “Tester les caractéristiques”.
 Dans ce module, vous pourrez sauvegarder votre simulation de joueur en vue d'une utilisation ultérieure.

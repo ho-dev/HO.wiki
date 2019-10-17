@@ -56,8 +56,10 @@ Then select the folder where you want to store his hrf (another folder than that
 
 **Update**
 
-* **MacOS**: not supported  (because the app is not signed)
 * **Windows / Linux** you can upgrade to the next version of HO using the update function
+* **MacOS**: not supported  (because the app is not signed)
+you have to do it manually: download the last HO.macOS.zip, extract it then drag HO.app in Application folder (or in location of the previous installation)
+
 
 **Restoring database**
 

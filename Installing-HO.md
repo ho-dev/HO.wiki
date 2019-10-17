@@ -57,7 +57,7 @@ Then select the folder where you want to store his hrf (another folder than that
 **Update**
 
 * **Windows / Linux** you can upgrade to the next version of HO using the update function
-* **MacOS**: not supported  (because the app is not signed)
+* **MacOS**: not supported
 you have to do it manually: download the last HO.macOS.zip, extract it then drag HO.app in Application folder (or in location of the previous installation)
 
 
@@ -124,7 +124,7 @@ Puis sélectionnez le dossier dans lequel vous voulez stocker son hrf (un autre 
 **Mise à jour**
 
 * **Windows / Linux** vous pouvez passer à la prochaine version de HO en utilisant la fonction de mise à jour
-* **MacOS**: non pris en charge (car l'application n'est pas signée)
+* **MacOS**: non pris en charge
 vous devez la faire manuellement: télécharger le dernier HO.macOS.zip, l'extraire puis faites glisser HO.app dans le dossier de l'application (ou dans celui de l'installation précédente)
 
 **Restauration de la base de données**
@@ -182,7 +182,7 @@ Para otro equipo: en la ventana de selección de equipo, seleccionar tu otro equ
 **Actualización**
 
 * **Windows / Linux** puedes actualizar a la siguiente versión de HO usando la función de actualizar.
-* **MacOS**: no disponible (la app no está firmada)
+* **MacOS**: no disponible
 debe hacerlo manualmente: descargue el último HO.macOS.zip, extráigalo y luego arrastre HO.app en la carpeta de la aplicación (o en la instalación anterior)
 
 **Realmacenar base de datos**

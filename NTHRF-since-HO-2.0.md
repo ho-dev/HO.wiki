@@ -7,8 +7,8 @@ If you're a National Team coach, you can use Nthrf to get current players and th
 1. Start HO!
 2. Select from menu 'File → Database → Database/User administration'.
 3. two way, depend of you already have a team in HO or not :
-►you already have your team in HO : Press 'Add'.
-►it's the first team in HO : Select "single user" and Press 'Edit'
+* * ►you already have your team in HO : Press 'Add'.
+* * ►it's the first team in HO : Select "single user" and Press 'Edit'
 4. Check National team
 5. Enter something as username, for example “National Team”.
 6. Press 'Save'.

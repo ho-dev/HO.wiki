@@ -31,8 +31,7 @@ If you're a National Team coach, you can use Nthrf to get current players and th
 13. Import
 * In the menu: file → "import hrf from hard drive" and select the Nthrf file you just saved to have the data of your selection.
 * You will see the internationals immediately in the list of players.
-14. Note
-* You can only download the Nthrf file once per HO session! - the download button remains disabled after the first activation.
+14. Note : You can only download the Nthrf file once per HO session! - the download button remains disabled after the first activation.
 
 ***
 ### Français
@@ -66,8 +65,7 @@ Si vous êtes sélectionneur de l'équipe nationale, vous pouvez utiliser Nthrf 
 * Dans le menu: fichier → "importer le hrf sur le disque dur" et sélectionnez le fichier Nthrf que vous venez de sauvegarder pour obtenir les informations de votre sélection.
 * Vous verrez immédiatement les internationaux dans la liste des joueurs.
 
-14. Remarque
-* Vous ne pouvez télécharger le fichier Nthrf qu'une fois par session HO! - le bouton de téléchargement reste grisé après la première activation.
+14. Remarque : Vous ne pouvez télécharger le fichier Nthrf qu'une fois par session HO! - le bouton de téléchargement reste grisé après la première activation.
 
 ***
 

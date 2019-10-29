@@ -182,7 +182,7 @@ Para otro equipo: en la ventana de selección de equipo, seleccionar tu otro equ
 
 * **Windows / Linux** puedes actualizar a la siguiente versión de HO usando la función de actualizar.
 * **MacOS**: debe hacerlo manualmente: descargue el último HO.macOS.zip, extráigalo y luego arrastre HO.app en la carpeta de la aplicación (o en la instalación anterior)
-http://osxdaily.com/2016/09/27/allow-apps-from-anywhere-macos-gatekeeper/
+si es necesario http://osxdaily.com/2016/09/27/allow-apps-from-anywhere-macos-gatekeeper/
 
 **Realmacenar base de datos**
 

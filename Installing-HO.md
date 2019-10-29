@@ -58,7 +58,7 @@ Then select the folder where you want to store his hrf (another folder than that
 
 * **Windows / Linux** you can upgrade to the next version of HO using the update function
 * **MacOS**: you have to do it manually: download the last HO.macOS.zip, extract it then drag HO.app in Application folder (or in location of the previous installation)
-
+if needed : http://osxdaily.com/2016/09/27/allow-apps-from-anywhere-macos-gatekeeper/
 
 **Restoring database**
 
@@ -124,6 +124,7 @@ Puis sélectionnez le dossier dans lequel vous voulez stocker son hrf (un autre 
 
 * **Windows / Linux** vous pouvez passer à la prochaine version de HO en utilisant la fonction de mise à jour
 * **MacOS**: vous devez la faire manuellement: télécharger le dernier HO.macOS.zip, l'extraire puis faites glisser HO.app dans le dossier de l'application (ou dans celui de l'installation précédente)
+si besoin http://osxdaily.com/2016/09/27/allow-apps-from-anywhere-macos-gatekeeper/
 
 **Restauration de la base de données**
 
@@ -181,6 +182,7 @@ Para otro equipo: en la ventana de selección de equipo, seleccionar tu otro equ
 
 * **Windows / Linux** puedes actualizar a la siguiente versión de HO usando la función de actualizar.
 * **MacOS**: debe hacerlo manualmente: descargue el último HO.macOS.zip, extráigalo y luego arrastre HO.app en la carpeta de la aplicación (o en la instalación anterior)
+http://osxdaily.com/2016/09/27/allow-apps-from-anywhere-macos-gatekeeper/
 
 **Realmacenar base de datos**
 

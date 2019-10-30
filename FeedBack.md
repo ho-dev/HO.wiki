@@ -1,4 +1,4 @@
-Don't forget, you have to use the same langage on HO and HT
+Don't forget, you have to use the **same langage** on HO and HT
 
 FeedBack have to be done after a team update, if not you will get a warning for update it at first
 

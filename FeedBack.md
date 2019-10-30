@@ -1,6 +1,21 @@
-[English](#English)
+FEEDBACK
 
-***
-### English
+Don't forget, you have to use the same langage on HO and HT
 
-![Use the double arrows will open the feedback popup](https://snipboard.io/Bw0PUY.jpg)
+![](https://snipboard.io/Bw0PUY.jpg)
+
+Use the double arrows will open the feedback popup
+
+![](https://snipboard.io/WhwozE.jpg)
+
+Set your lineup as recommended at step 1
+
+![](https://snipboard.io/PHYxdg.jpg)
+
+Copy the ratings on HT and paste them at step 2
+
+![](https://snipboard.io/xIsFnz.jpg)
+
+Click on [Refresh], you will see the delta between HO and HT then [Send]
+
+Thanks for your participation

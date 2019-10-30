@@ -9,6 +9,7 @@ Use the double arrows will open the feedback popup
 ![](https://snipboard.io/WhwozE.jpg)
 
 Set your lineup as recommended (the green box) at step 1 (here the example is for keeper)
+
 attitude and tactic have to be normal
 
 ![](https://snipboard.io/PHYxdg.jpg)

@@ -16,6 +16,6 @@ Copy the ratings on HT and paste them at step 2
 
 ![](https://snipboard.io/xIsFnz.jpg)
 
-Click on [Refresh], you will see the delta between HO and HT then [Send]
+Click on **[Refresh]**, you will see the delta between HO and HT then **[Send]**
 
 Thanks for your participation

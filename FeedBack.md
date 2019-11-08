@@ -1,4 +1,8 @@
-Don't forget, you have to use the **same langage** on HO and HT
+In order to work, you have to be in one of the following situation:
+
+  - use the **same language on HO and HT and the language to be "sufficiently" translated** (if not the case please report the bug on GitHub and we will indicate you which term to translate to support your language
+   
+ - use **HT in English** and HO in your language of choice
 
 FeedBack have to be done after a team update, if not you will get a warning for update it at first
 

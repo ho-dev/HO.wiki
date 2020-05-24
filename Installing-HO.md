@@ -51,7 +51,8 @@ Enter your login details as requested, Hattrick will give you a code Copy the co
 
 Little trick: select the code then CTRL + C to copy it and CTRL + V to paste it
 
-![Screenshot 2020-05-24 at 19 53 58](https://user-images.githubusercontent.com/114285/82762521-69764e80-9df9-11ea-89ac-4b6ab812e5a0.png)
+![Screenshot 2020-05-24 at 19 53 58](https://user-images.githubusercontent.com/114285/82762599-d1c53000-9df9-11ea-8bb2-440ed6063ffb.png)
+
 
 **Add an other team in HO**
 

@@ -10,24 +10,24 @@ Hattrick Organizer! requires Java as runtime environment JDK >= 8.0
 
 **Choose your Download**
 
-Installers exist for Windows, Linux and MacOS, but you can also decide to install a platform agnostic java application.
+Installers exist for Windows, Linux and MacOS, but you can also decide to install a platform-agnostic java application.
 
 **Additional note for macOS**
 
-The db folder will be created at the root of user directory, it is ennoying, but at the moment there is no fix for this.
-(Be careful to backup your existing database. )
+The db folder will be created at the root of user directory, it is annoying, but at the moment there is no fix for this.
+(Be careful to backup your existing database)
 
-Doubleclick on the Hattrick Organizer application, it will ask you if you want to run the app downloaded from internet, click on Open. Because the application is not signed by Mac Developer key, you need to confirm the execution at first launch (security settings)
+Double-click on the Hattrick Organizer application, it will ask you if you want to run the app downloaded from internet, click on Open. Because the application is not signed by Mac Developer key, you need to confirm the execution at first launch (security settings).
 
 **Modules**
 
-All are not enabled by default, select and set the ones you plan to use (File → Preferences → Modules tab)
+All modules are not enabled by default, select and set the ones you plan to use (File → Preferences → Modules tab)
 
 * automatic = activated in the tabs when HO starts!
 * enabled = available in functions but not loaded at startup
 * disabled = unavailable, unless you activate them ^^
 
-for "team analyzer" and "Player analysis", there are other options that can be activated
+for "team analyzer" and "Player analysis", there are other options that can be activated.
 
 **First connexion**
 
@@ -53,16 +53,17 @@ Little trick: select the code then CTRL + C to copy it and CTRL + V to paste it
 
 ![Screenshot 2020-05-24 at 19 53 58](https://user-images.githubusercontent.com/114285/82762599-d1c53000-9df9-11ea-8bb2-440ed6063ffb.png)
 
+Please note that you should not enter your Hattrick password in any third-party tools, make sure you do not enter your Hattrick password anywhere in HO.
 
-**Add an other team in HO**
+**Add another team to HO**
 
-File → Database → Database/User administration: Press 'Add', enter your teamname, 'Save' then restart HO
+File → Database → Database/User administration: Press 'Add', enter your team name, 'Save' then restart HO
 
 **HRFs files**
 
 Storage of your hrf: it is not mandatory but if you decide to store them, please make sure to select a folder in which you have writing rights.
 
-For an other team: In the "Team Selection" window, select your other team
+For another team: In the "Team Selection" window, select your other team
 Then select the folder where you want to store his hrf (another folder than that of your first team)
 
 **Update**
@@ -73,7 +74,7 @@ if needed : http://osxdaily.com/2016/09/27/allow-apps-from-anywhere-macos-gateke
 
 **Restoring database**
 
-If any problem, make a backup from your folder db (and file user.xml if you have more than one team)
+If you encounter any problem, make a backup from your folder db (and file user.xml if you have more than one team)
 
 In your db folder are zip files. Extract one of them into your current folder. You get a warning message if you want to overwrite existing files, confirm it with “Yes”.
 

@@ -35,13 +35,23 @@ For the first connection "F11" or, in the menu bar, "file" -> "download"
 
 You see in the middle of the software a button with "open url" written on it
 
+![Screenshot 2020-05-24 at 19 48 32](https://user-images.githubusercontent.com/114285/82762498-49468f80-9df9-11ea-8bcc-23558972e0cf.png)
+
+
 Click on it and a link appears just below the button while opening a hattrick page in your browser (if this page does not open, copy and paste the link in the browser)
 
 The link looks like this: https://chpp.hattrick.org/oauth/authorize.aspx.…
 
+![Screenshot 2020-05-24 at 19 48 46](https://user-images.githubusercontent.com/114285/82762531-75faa700-9df9-11ea-8f4b-54a067038187.png)
+
+
 Enter your login details as requested, Hattrick will give you a code Copy the code into hattrick organizer
 
+![Screenshot 2020-05-24 at 19 48 58](https://user-images.githubusercontent.com/114285/82762513-611e1380-9df9-11ea-89c1-a010174c0537.png)
+
 Little trick: select the code then CTRL + C to copy it and CTRL + V to paste it
+
+![Screenshot 2020-05-24 at 19 53 58](https://user-images.githubusercontent.com/114285/82762521-69764e80-9df9-11ea-89ac-4b6ab812e5a0.png)
 
 **Add an other team in HO**
 
